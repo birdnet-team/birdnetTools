@@ -16,8 +16,16 @@ A cheatsheet showing the `birdnetTools` workflow can be found
 
 ## Installation
 
-You can install the development version of birdnetTools from GitHub
-with:
+Run one of the following in the R console:
+
+1.  Install the released version from r-universe (recommended):
+
+``` r
+
+install.packages('birdnetTools', repos = c('https://sunnytseng.r-universe.dev', 'https://cloud.r-project.org'))
+```
+
+2.  **Or** install the development version from GitHub:
 
 ``` r
 
